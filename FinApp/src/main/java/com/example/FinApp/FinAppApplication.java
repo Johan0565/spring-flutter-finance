@@ -7,7 +7,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class FinAppApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(FinAppApplication.class, args);
+
+        //SpringApplication.run(FinAppApplication.class, args);
 	}
 
 }
